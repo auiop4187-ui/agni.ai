@@ -1,0 +1,6 @@
+{
+  "name": "Agni — World History AI",
+  "description": "Agni — where all knowledge meets. A fast all-knowledge AI chatbot with Agni ID accounts, Balance, Plus, and Pro modes, artwork generation, and an admin console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

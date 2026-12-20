@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agni – Where All Knowledge Meets</title>
+    <meta
+      name="description"
+      content="Ask Agni anything across science, coding, writing, math, ideas, and more. Create an Agni ID and choose fast Balance, Plus, or Pro reasoning modes."
+    />
+    <meta
+      name="keywords"
+      content="Agni AI, all knowledge AI, AI chatbot, Agni ID, Agni Balance, Agni Plus, Agni Pro, Agni Imagine"
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#1E3A8A" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Agni" />
+    <meta property="og:title" content="Agni – Where All Knowledge Meets" />
+    <meta
+      property="og:description"
+      content="Ask Agni anything across science, coding, writing, math, ideas, and more. Choose Balance, Plus, or Pro reasoning modes."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Agni – Where All Knowledge Meets" />
+    <meta
+      name="twitter:description"
+      content="Fast answers and deep reasoning across every topic with Agni."
+    />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('agni-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Agni – Where All Knowledge Meets",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "description": "A fast, general-purpose AI chatbot with Agni ID accounts and three reasoning modes: Agni Balance (Free), Agni Plus ($9/month), and Agni Pro ($24/month).",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Agni Balance",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Agni Plus",
+            "price": "9",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Agni Pro",
+            "price": "24",
+            "priceCurrency": "USD"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#F8F7F4] text-[#1B1917] dark:bg-[#0F1115] dark:text-[#F3F2EE] antialiased selection:bg-[#1E3A8A]/20 dark:selection:bg-[#93C5FD]/25">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

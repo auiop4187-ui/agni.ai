@@ -1,0 +1,10 @@
+{
+  "name": "Agni – Where All Knowledge Meets",
+  "short_name": "Agni",
+  "description": "Ask Agni anything across science, coding, writing, math, ideas, and more.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F7F4",
+  "theme_color": "#1E3A8A",
+  "icons": []
+}
